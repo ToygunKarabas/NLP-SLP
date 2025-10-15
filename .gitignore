@@ -5,6 +5,7 @@ nlp_spacy_models.pkl
 classification metric infos/
 trainer_output/
 fine_tuned_models/
+fine_tuned_models_gpu/
 
 # Ignore Mac DS_Store files
 .DS_Store
